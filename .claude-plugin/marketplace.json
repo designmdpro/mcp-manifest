@@ -1,0 +1,21 @@
+{
+  "name": "designmdpro",
+  "owner": {
+    "name": "DesignMD Pro",
+    "email": "support@designmdpro.app"
+  },
+  "metadata": {
+    "description": "DesignMD Pro plugins for Claude Code",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "designmdpro",
+      "source": "./",
+      "description": "Search a curated library of real website design systems and read their DESIGN.md tokens, guidance and revision history: colors, typography, spacing, radii and components. Works anonymously; sign in with a DesignMD Pro account to unlock Pro tokens.",
+      "version": "1.0.0",
+      "category": "design",
+      "homepage": "https://www.designmdpro.app/integrations/mcp"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "designmdpro",
+  "version": "1.0.0",
+  "description": "Search a curated library of real website design systems and read their DESIGN.md tokens, guidance and revision history: colors, typography, spacing, radii and components. Works anonymously; sign in with a DesignMD Pro account to unlock Pro tokens.",
+  "mcpServers": {
+    "designmdpro": {
+      "httpUrl": "https://www.designmdpro.app/mcp"
+    }
+  }
+}

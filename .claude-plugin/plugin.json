@@ -1,0 +1,20 @@
+{
+  "name": "designmdpro",
+  "version": "1.0.0",
+  "description": "Search a curated library of real website design systems and read their DESIGN.md tokens, guidance and revision history: colors, typography, spacing, radii and components. Works anonymously; sign in with a DesignMD Pro account to unlock Pro tokens.",
+  "author": {
+    "name": "DesignMD Pro",
+    "email": "support@designmdpro.app",
+    "url": "https://www.designmdpro.app"
+  },
+  "homepage": "https://www.designmdpro.app/integrations/mcp",
+  "repository": "https://github.com/designmdpro/mcp-manifest",
+  "license": "MIT",
+  "keywords": ["designmdpro", "designmd pro", "design.md", "design system", "design tokens", "mcp"],
+  "mcpServers": {
+    "designmdpro": {
+      "type": "http",
+      "url": "https://www.designmdpro.app/mcp"
+    }
+  }
+}

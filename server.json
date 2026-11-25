@@ -1,0 +1,50 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.designmdpro/designmdpro",
+  "title": "DesignMD Pro",
+  "description": "Search curated website design systems and read their DESIGN.md tokens, guidance and revisions.",
+  "version": "1.2.0",
+  "websiteUrl": "https://www.designmdpro.app/integrations/mcp",
+  "icons": [
+    {
+      "src": "https://www.designmdpro.app/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    },
+    {
+      "src": "https://www.designmdpro.app/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.designmdpro.app/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional DesignMD API key (dmdp_…) from https://www.designmdpro.app/account/api-keys. Without it, access is anonymous, rate-limited and public-tier; Pro keys unlock full tokens and revisions.",
+          "value": "Bearer {api_key}",
+          "isRequired": false,
+          "isSecret": true,
+          "variables": {
+            "api_key": {
+              "description": "DesignMD API key (dmdp_…)",
+              "isRequired": false,
+              "isSecret": true
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/designmdpro/mcp-manifest",
+    "source": "github"
+  }
+}
