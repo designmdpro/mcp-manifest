@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "designmdpro",
+  "version": "1.6.0",
+  "description": "Search curated website design systems as DESIGN.md specs and apply their color, typography, spacing, and component tokens with three bundled design workflows.",
+  "author": {
+    "name": "DesignMD Pro",
+    "url": "https://www.designmdpro.app"
+  },
+  "homepage": "https://www.designmdpro.app/mcp",
+  "repository": "https://github.com/designmdpro/mcp-manifest",
+  "license": "MIT",
+  "keywords": [
+    "design-system",
+    "design-tokens",
+    "design-md",
+    "mcp",
+    "ui"
+  ]
+}
